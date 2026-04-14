@@ -1,0 +1,24 @@
+# --- Obsidian 基础忽略 ---
+.obsidian/workspace.json      # 记录了你上次打开了哪个窗口，没必要上传
+.obsidian/last-state.json
+.obsidian/plugins/            # 如果你希望在多台电脑同步插件设置，可以不忽略
+                              # 但建议忽略，在另一台机器重新加载更干净
+
+# --- LLM Wiki 专用忽略 (非常重要) ---
+.llm_wiki/                    # LLM Wiki 的本地数据库、日志和缓存
+node_modules/                 # 如果你本地运行了相关工具
+dist/
+*.log
+
+# --- 存储与缓存 (关键) ---
+.DS_Store                     # macOS 垃圾文件
+Thumbs.db                     # Windows 缩略图
+.cache/                       # 本地 Embedding 向量缓存
+.vector_db/                   # 如果 LLM Wiki 生成了本地向量数据库文件夹
+
+# --- 环境与敏感信息 ---
+.env                          # 存放 API Keys (如 OpenAI/Claude Key) 的文件，绝对不能上传！
+.secrets/
+
+# --- 可选：如果你不想把整个原始文件库都传上去 ---
+# raw/link/                   # 如果你觉得剪藏的网页太多太杂，可以不上传到 GitHub

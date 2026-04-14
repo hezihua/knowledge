@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "heres-the-structured-wiki-content-based-on-the-sou-2026-04-13.md": {
+      "hash": "47c508b0010afe4e52e0f129adc7d85ad8d706a218117cfca522791f058a0100",
+      "timestamp": 1776092954491,
+      "filesWritten": [
+        "wiki/log.md",
+        "wiki/sources/heres-the-structured-wiki-content-based-on-the-sou-2026-04-13.md"
+      ]
+    },
+    "key-takeaways-and-concepts-for-the-wiki-2026-04-13.md": {
+      "hash": "ddb94ae6ea812dbd00f1f76f537229f354c0ad5eaa3e7ccd81fa2f0be80fd4e1",
+      "timestamp": 1776093393207,
+      "filesWritten": [
+        "wiki/entities/greeks.md",
+        "wiki/concepts/delta.md",
+        "wiki/concepts/gamma.md",
+        "wiki/concepts/theta.md",
+        "wiki/concepts/vega.md",
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/overview.md",
+        "wiki/sources/key-takeaways-and-concepts-for-the-wiki-2026-04-13.md"
+      ]
+    },
+    "key-takeaways-from-2026-04-14.md": {
+      "hash": "106626ee5ae10fc39fe31c7e0f023901fb30b443f9b72c9d2e9f1f0bdf068f0d",
+      "timestamp": 1776175853292,
+      "filesWritten": [
+        "wiki/concepts/金融学概述.md",
+        "wiki/concepts/资产组合理论.md",
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/overview.md",
+        "wiki/sources/key-takeaways-from-2026-04-14.md"
+      ]
+    }
+  }
+}
